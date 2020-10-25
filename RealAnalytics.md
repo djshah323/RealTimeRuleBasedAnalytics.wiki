@@ -1,6 +1,6 @@
 ![](https://i.ibb.co/ZVxjZ6J/Analytics.png)
 
-Building Custom Data Pipelines
+**`Building Custom Data Pipelines`**
 Preface
 A DataScience Pipeline has become a necessity for organisations to make informed decisions
 about their businesses or for their customers. It helps to provide several insights on various
